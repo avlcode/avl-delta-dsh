@@ -1,0 +1,7 @@
+- id: llm-pi-ai
+  name: '@deepseek-ai/dsh-llm-pi-ai'
+  inject:
+    landiDeltaHostSeat: true
+- insert:
+    - id: avl-delta-extension
+      name: avl-delta-dsh

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Adaptador del protocolo AVL Delta para Landi",
+    "description": "Conecta los modelos Landi mediante AVL Delta. En conversaciones de varios turnos, el adaptador puede enviar referencias a las instrucciones del sistema y al historial ya almacenados, junto con los mensajes nuevos. Así se reduce el volumen de datos enviados."
+  }
+}

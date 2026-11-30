@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Landi AVL Delta Protocol Adapter",
+    "description": "Connects Landi models over AVL Delta. In multi-turn conversations, the adapter can reference cached system prompts and message prefixes and send only new messages, reducing repeated uploads and upstream traffic."
+  }
+}

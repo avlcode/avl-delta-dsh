@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Landi-Protokolladapter für AVL Delta",
+    "description": "Verbindet Landi-Modelle über das Protokoll AVL Delta. In längeren Dialogen kann der Adapter auf bereits gespeicherte Systemanweisungen und den Anfang des Nachrichtenverlaufs verweisen und nur neue Nachrichten senden. Das verringert die übertragene Datenmenge."
+  }
+}
