@@ -21,9 +21,11 @@
 
 在终端中执行以下命令，直接从 [GitHub 仓库](https://github.com/avlcode/avl-delta-dsh) 安装：
 
+
+
 ```sh
 dsh plugin --profile web add git+https://github.com/avlcode/avl-delta-dsh.git
-``
+```
 
 将 `web` 替换为实际使用的 profile 名称，安装后重启对应的 DSH 应用。桌面端（Electron）请使用上面的插件管理器安装。
 
