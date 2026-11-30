@@ -1,6 +1,6 @@
 {
-  "name": "avl-delta-dsh",
-  "version": "0.3.0",
+  "name": "@antiylabs/avl-delta-dsh",
+  "version": "0.3.3",
   "description": "让澜砥模型通过 AVL Delta 协议传输请求。在多轮对话中，插件可用引用复用服务端已缓存的系统提示词和消息前缀，只上传新增消息，减少重复传输和上行流量。",
   "type": "module",
   "main": "./index.js",
@@ -40,6 +40,7 @@
     "avl",
     "delta",
     "avl-delta",
+    "avl-delta-dsh",
     "澜砥",
     "dsh-plugin"
   ]

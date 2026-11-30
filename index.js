@@ -1,4 +1,31 @@
-import * as delta from './adapter.js'
+import { registerHooks } from 'node:module'
+import { join } from 'node:path'
+import { pathToFileURL } from 'node:url'
+
+const adapterURL = new URL('./adapter.js', import.meta.url).href
+
+async function loadAdapter() {
+  if (!process.versions.electron || !process.resourcesPath) return import(adapterURL)
+
+  // Desktop ships the adapter's peer packages inside the application's ASAR.
+  const hostURL = pathToFileURL(join(process.resourcesPath, 'app.asar', 'dsh', 'package.json')).href
+  const hook = registerHooks({
+    resolve(specifier, context, nextResolve) {
+      if (context.parentURL === adapterURL &&
+          (specifier.startsWith('@deepseek-ai/') || specifier.startsWith('@earendil-works/'))) {
+        return nextResolve(specifier, { ...context, parentURL: hostURL })
+      }
+      return nextResolve(specifier, context)
+    }
+  })
+  try {
+    return await import(adapterURL)
+  } finally {
+    hook.deregister()
+  }
+}
+
+const delta = await loadAdapter()
 
 export const inject = ['loader', 'llm']
 export function apply(ctx) {

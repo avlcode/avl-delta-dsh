@@ -4,4 +4,4 @@
     landiDeltaHostSeat: true
 - insert:
     - id: avl-delta-extension
-      name: avl-delta-dsh
+      name: '@antiylabs/avl-delta-dsh'
