@@ -10,19 +10,14 @@ AVL Delta 可以减少多轮对话的上行流量。例如，第二轮提问时�
 
 ### 桌面端
 
-方式一：
+打开 **插件 → 添加插件**，任选一种来源，输入对应内容并确认安装。
 
-1. 打开 **插件 → 添加插件**，输入 `@antiylabs/avl-delta-dsh` 并确认安装。
-2. 打开插件详情，确认组件显示 **运行中**。如果尚未启用，打开组件开关。
-3. 前往 **设置 → 模型** 添加 **avl-landi **作为第三方提供商。
+| 安装来源 | 输入内容 |
+| --- | --- |
+| npm 机构包（推荐） | `@antiylabs/avl-delta-dsh` |
+| GitHub 仓库 | `https://github.com/avlcode/avl-delta-dsh.git` |
 
-方式二：
-
-1. 打开 **插件 → 添加插件**，输入 https://github.com/avlcode/avl-delta-dsh.git 并确认安装。
-2. 打开插件详情，确认组件显示 **运行中**。如果尚未启用，打开组件开关。
-3. 前往 **设置 → 模型** 添加 **avl-landi **作为第三方提供商。
-
-
+安装后打开插件详情。如果组件尚未启用，打开组件开关。看到 **运行中** 后，前往 **设置 → 模型**，在第三方模型提供商中选择 **antiy-landi**。
 
 ### 命令行（Web 等 profile）
 
@@ -44,11 +39,7 @@ dsh plugin --profile web add git+https://github.com/avlcode/avl-delta-dsh.git
 
 > 请在我当前使用的 DeepSeek Harness 中安装并启用「澜砥 AVL Delta 协议适配器」（npm 包名 `@antiylabs/avl-delta-dsh`）。桌面端使用插件管理器，Web 端使用当前 profile 的 `dsh plugin` 命令。如果 npm 源不可用，请从 `https://github.com/avlcode/avl-delta-dsh.git` 安装。完成后确认组件是否显示「运行中」。
 
-
-
-![安装后插件效果如下图](./images/001.png)
-
-
+![澜砥 AVL Delta 协议适配器安装后的插件页面](https://raw.githubusercontent.com/avlcode/avl-delta-dsh/main/images/001.png)
 
 ## 配置澜砥模型
 
